@@ -24,7 +24,15 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
 
 ### Motivação
 
+O objetivo desta wiki complementar ao repositório é reunir os principais artefatos gerados nos processos de homologação de software e nos ciclos de teste.
+
+Por quê?
+
+Para que seja tanto uma fonte de consulta rápida quanto de estudos na área de qualidade de software.
+
 ### Plano
+
+O [Plano de teste]() é um guia que contém todas as informações sobre como e em que condições os testes serão realizados no software.
 
 ### Ferramentas
 
