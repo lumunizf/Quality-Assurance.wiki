@@ -11,7 +11,6 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
 
 ------
 <p align="center">
-    <a href="#motivação">Motivação</a> &bull;
     <a href="#plano">Plano de teste</a> &bull;
     <a href="#ferramentas">Ferramentas</a> &bull;
     <a href="#testes">Tipos de teste</a> &bull;
