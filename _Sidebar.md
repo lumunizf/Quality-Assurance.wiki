@@ -1,3 +1,3 @@
- - Teste
+ - [Plano de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Plano-de-teste)
  - Teste 2
  - Teste n
