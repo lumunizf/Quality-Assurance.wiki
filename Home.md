@@ -3,10 +3,10 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
 </p>
 
 <div align="center">
-   <img
-      alt="Quality Assurance"  
-      src="img/qa-red.png"
-      width="150">    
+    <img
+      alt="Quality Assurance"   
+      src="https://github.com/lumunizf/Quality-Assurance/blob/master/img/qa-red.png"
+      width="50"> 
 </div>
 
 ------
