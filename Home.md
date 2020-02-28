@@ -16,6 +16,7 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
     <a href="#ferramentas">Ferramentas</a> &bull;
     <a href="#testes">Tipos de teste</a> &bull;
     <a href="#bugs">Gestão de Falhas</a> &bull;
+    <a href="#glossário">Glossário</a> &bull;
     <a href="#license">Licença</a>
 </p>
 
@@ -30,5 +31,7 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
 ### Testes
 
 ### Bugs
+
+### Glossário
 
 ### License
