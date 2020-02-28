@@ -1,6 +1,4 @@
 
-**Dúvidas, críticas (construtivas) ou sugestões? Entre em contato!** 😄 
-
 <br/>
 
 <div align="center">
@@ -9,6 +7,10 @@
         src="img/social-media.jpg"
         width="100">
 </div>
+
+<br/>
+
+**Dúvidas, críticas (construtivas) ou sugestões? Entre em contato!** 😄 
 
 <br/>
 
