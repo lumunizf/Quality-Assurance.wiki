@@ -37,3 +37,6 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
 ### Contato
 
 ### License
+
+⚖️ Este projeto está licenciado sob os termos da **MIT License** © [Luciana Muniz Freire](https://br.linkedin.com/in/lumunizf). <BR/>
+Para mais informações leia o arquivo de [LICENÇA](https://github.com/lumunizf/Test-automation/blob/master/LICENSE).
