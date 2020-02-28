@@ -1,3 +1,4 @@
  - [Plano de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Plano-de-teste)
- - Teste 2
- - Teste n
+ - [Ferramentas de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Ferramentas-de-teste)
+ - [Massa de dados](https://github.com/lumunizf/Quality-Assurance/wiki/Massa-de-dados)
+ - [Gestão de falhas](https://github.com/lumunizf/Quality-Assurance/wiki/Gest%C3%A3o-de-falhas)
