@@ -9,18 +9,14 @@ Welcome to the Quality-Assurance wiki!
     <a href="#license">Licença</a>
 </p>
 
-# Motivação
+### Motivação
 
-# Plano
+### Plano
 
-# Ferramentas
+### Ferramentas
 
-# Testes
+### Testes
 
-# Bugs
+### Bugs
 
-
-
-
-
-# License
+### License
