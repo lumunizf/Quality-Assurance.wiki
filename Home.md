@@ -4,7 +4,7 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
 
 <div align="center">
    <img
-      alt="Quality Assurance"
+      alt="Quality Assurance"  
       src="img/qa-red.png"
       width="150">    
 </div>
