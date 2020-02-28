@@ -4,3 +4,4 @@
  - [Massa de dados](https://github.com/lumunizf/Quality-Assurance/wiki/Massa-de-dados)
  - [Gestão de falhas](https://github.com/lumunizf/Quality-Assurance/wiki/Gest%C3%A3o-de-falhas)
  - [Glossário](https://github.com/lumunizf/Quality-Assurance/wiki/Gloss%C3%A1rio)
+ - [Contato](https://github.com/lumunizf/Quality-Assurance/wiki/Contato)
