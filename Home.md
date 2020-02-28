@@ -32,7 +32,7 @@ Para que seja tanto uma fonte de consulta rápida quanto de estudos na área de 
 
 ### Plano
 
-O [Plano de teste]() é um guia que contém todas as informações sobre como e em que condições os testes serão realizados no software.
+O [Plano de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Plano-de-teste) é um guia que contém todas as informações sobre como e em que condições os testes serão realizados no software.
 
 ### Ferramentas
 
