@@ -1,4 +1,5 @@
  - [Home](https://github.com/lumunizf/Quality-Assurance/wiki)
+ - [Artigos](https://github.com/lumunizf/Quality-Assurance/wiki/Artigos)
  - [Plano de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Plano-de-teste)
  - [Caso de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Caso-de-teste)
  - [Ferramentas de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Ferramentas-de-teste)
