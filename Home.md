@@ -15,6 +15,7 @@ Bem vindo(a) ao wiki do repositório Quality-Assurance!
     <a href="#ferramentas">Ferramentas</a> &bull;
     <a href="#testes">Tipos de teste</a> &bull;
     <a href="#bugs">Gestão de Falhas</a> &bull;
+    <a href="#artigos">Artigos</a> &bull;
     <a href="#glossário">Glossário</a> &bull;
     <a href="#contato">Contato</a> &bull;
     <a href="#license">Licença</a>
@@ -39,6 +40,10 @@ O [Plano de teste](https://github.com/lumunizf/Quality-Assurance/wiki/Plano-de-t
 ### Testes
 
 ### Bugs
+
+### Artigos
+
+Atalho para os [Artigos](https://github.com/lumunizf/Quality-Assurance/wiki/Artigos) que escrevi sobre qualidade e testes de software.
 
 ### Glossário
 
